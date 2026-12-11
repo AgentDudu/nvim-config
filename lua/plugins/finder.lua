@@ -21,6 +21,10 @@ return {
     'nvim-tree/nvim-tree.lua',
     dependencies = { 'nvim-tree/nvim-web-devicons' },
     keys = { { '<leader>e', '<cmd>NvimTreeToggle<cr>', desc = 'file tree' } },
-    opts = {},
+    opts = {
+      -- git status blocks tree open on large tex dirs; gitsigns covers git in the buffer
+      git = { enable = false },
+      filesystem_watchers = { enable = false }, -- tex builds churn aux/log/pdf files; R refreshes
+    },
   },
 }
