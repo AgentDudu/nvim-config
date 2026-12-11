@@ -6,7 +6,7 @@ return {
     build = ':TSUpdate',
     config = function()
       require('nvim-treesitter').install {
-        'c', 'cpp', 'css', 'go', 'html', 'json', 'lua', 'python', 'rust', 'typescript', 'tsx',
+        'c', 'cpp', 'css', 'go', 'html', 'json', 'latex', 'lua', 'python', 'rust', 'typescript', 'tsx',
       }
     end,
   },

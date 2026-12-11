@@ -27,6 +27,7 @@ return {
         cssls = 'vscode-css-language-server',
         clangd = 'clangd',
         rust_analyzer = 'rust-analyzer',
+        texlab = 'texlab',
       }
       for name, exec in pairs(servers) do
         if vim.fn.executable(exec) == 1 then vim.lsp.enable(name) end

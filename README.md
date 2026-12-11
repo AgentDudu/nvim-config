@@ -7,6 +7,7 @@ Personal Neovim config — no distro, cherry-picked plugins, `<space>` leader, L
 - Neovim >= 0.12
 - A Nerd Font (uses JetBrainsMono NFM)
 - Recommended: ripgrep, fzf, git, lazygit
+- For LaTeX: TeX Live (`latexmk`, `pdflatex`) already on PATH; `:MasonInstall texlab` once
 
 ## Install (Windows)
 
@@ -49,6 +50,7 @@ Full 40-char commits live in [`lazy-lock.json`](lazy-lock.json).
 | `<leader>e` · `-` | file tree · oil |
 | `<leader>g` | lazygit |
 | `<leader>cf` | format buffer |
+| `<leader>lb` | build LaTeX with latexmk (PDF next to `.tex`) |
 | `gd` · `gD` · `K` | definition · declaration · hover docs (toggle) |
 | `gra` · `grn` · `grr` | code action (refactor) · rename · references |
 | `<leader>dq` | diagnostics quickfix |
